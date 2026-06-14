@@ -16,7 +16,7 @@ export interface JourneyMilestone {
 export const journeyMilestones: JourneyMilestone[] = [
   {
     id: 'education',
-    year: '2018–2022',
+    year: '2016–2020',
     title: 'Engineering Foundation',
     company: 'Bachelor of Technology',
     location: 'India',
@@ -34,7 +34,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: 'cognizant',
-    year: '2022–2023',
+    year: '2020–2023',
     title: 'Enterprise Software Engineering',
     company: 'Cognizant',
     location: 'India',
@@ -101,7 +101,7 @@ export const journeyMilestones: JourneyMilestone[] = [
       'Created agentic test automation frameworks',
       'Built developer intelligence platforms measuring AI productivity',
     ],
-    tech: ['Claude Code', 'OpenAI Codex', 'Python', 'LangChain', 'AI Agents', 'Vector DBs', 'Prompt Engineering'],
+    tech: ['Claude Code', 'OpenAI Codex', 'AI Agents', 'Vector DBs'],
   },
   {
     id: 'future',

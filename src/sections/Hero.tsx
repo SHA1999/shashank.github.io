@@ -245,7 +245,7 @@ export default function Hero() {
           className="flex flex-wrap items-center justify-center gap-8 text-center"
         >
           {[
-            { value: '3+', label: 'Years Experience' },
+            { value: '6+', label: 'Years Experience' },
             { value: '5+', label: 'Major Projects' },
             { value: 'AWS', label: 'Cloud Platform' },
             { value: 'AI', label: 'Agent Engineering' },

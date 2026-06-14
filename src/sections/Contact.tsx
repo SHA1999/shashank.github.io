@@ -16,7 +16,7 @@ const LinkedinIcon = ({ size = 16 }: { size?: number }) => (
   </svg>
 );
 
-const EMAIL = 'shashank.gonuguntla@example.com';
+const EMAIL = 'gonuguntlashashank@gmail.com';
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -109,7 +109,7 @@ export default function Contact() {
 
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com/in/shashank-gonuguntla"
+                  href="https://www.linkedin.com/in/shashank-gonuguntla"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-4 rounded-xl bg-white/5 border border-white/5 hover:border-blue-500/20 hover:bg-blue-500/5 transition-all group"
